@@ -22,11 +22,13 @@
 
 ## Why NeoSIS_PiX?
 
-If you just need to quickly remove a background or prepare a passport photo, you shouldn't have to upload your personal portrait-or your family's photos-to a random website that may never delete them and could reuse them who knows where.
+If you just need to quickly remove a background or prepare a passport photo, you shouldn't have to upload your personal portrait (or your family's photos) to a random website that may never delete them and could reuse them who knows where.
 
 **NeoSIS_PiX was built with privacy first:**
 - **Your photos never leave your computer.** Every cutout, crop, compression, and print sheet is processed 100% locally on your own PC.
 - **Zero uploads, zero accounts, zero watermarks, zero tracking.**
+- **Completely self-contained.** No Python, no .NET runtime, no Visual C++ Redistributables, and no extra downloads required. Just install or extract and run.
+
 ---
 
 ## Features
@@ -79,7 +81,7 @@ Grab the latest release from the [Releases](https://github.com/MHasan55/NeoSIS_P
 | Package | File | Description |
 | :--- | :--- | :--- |
 | **Windows Installer** | `NeoSIS_PiX-1.0.0-win64-setup.exe` | Standard Windows installer with Start Menu / Desktop shortcuts and clean uninstaller. |
-| **Portable ZIP** | `NeoSIS_PiX-1.0.0-win64-portable.zip` | Extract anywhere and run `NeoSIS_PiX.exe`-no installation needed. |
+| **Portable ZIP** | `NeoSIS_PiX-1.0.0-win64-portable.zip` | Extract anywhere and run `NeoSIS_PiX.exe`, no installation needed. |
 
 **System Requirements:** Windows 10 (1809 or later) or Windows 11 (64-bit).
 
